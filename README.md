@@ -11,8 +11,14 @@ holbertonschool-cybersecurity/
 ├── security_concepts/       # Contrôle d'accès, logs et défense
 ├── python_for_cyber/        # Python appliqué à la cybersécurité
 ├── system_vulnerabilities/  # Vulnérabilités, correctifs, identité et conteneurs
+├── ethical_hacking/         # Préparation et cadrage professionnel des missions
 └── strategy_layer/          # Analyse métier et stratégie de sécurité
 ```
+
+## Ethical Hacking
+
+- `6x00_day_one` : premier exercice de cadrage pré-engagement, avec un brouillon
+  de périmètre, de règles d'engagement et d'autorisations pour CareNet.
 
 ## Linux Security
 
