@@ -1,0 +1,175 @@
+CareNet Regional Clinics
+Pre-Engagement Package: First Draft
+
+Status: Discussion draft only. This document does not authorize testing. No
+testing should begin until the scope, permissions, and Rules of Engagement have
+been reviewed and signed by the appropriate parties.
+
+1. Engagement objectives
+
+CareNet has requested a security assessment following a ransomware incident
+six months ago and ahead of an insurance renewal. The proposed objective is to
+identify and validate security weaknesses that could contribute to ransomware
+exposure, while avoiding disruption to clinical operations and protecting
+patient information.
+
+The requested "full security assessment" is too broad to serve as an approved
+test scope. The work needs defined systems, boundaries, methods, dates, and
+exclusions before it can be scheduled.
+
+2. Proposed scope
+
+The following assets may be considered for testing after CareNet confirms
+ownership, provides an inventory, and gives written authorization:
+
+- The public appointment-booking website, including its supporting application
+  and APIs, if CareNet owns or is authorized to test them.
+- CareNet-owned internet-facing infrastructure identified by confirmed IP
+  addresses and domains.
+- Internal servers and networks at the central IT office and the four clinics,
+  limited to an agreed inventory and network ranges.
+- Clinic WiFi networks, only after each site, network, and permitted testing
+  method is documented.
+- A review of relevant ransomware controls and evidence, such as backup and
+  recovery processes, segmentation, endpoint protection, and incident-response
+  procedures. This review should avoid accessing patient records unless
+  separately approved and necessary.
+
+Testing should use non-destructive methods. The final scope must list exact
+domains, IP ranges, sites, applications, and test accounts.
+
+3. Proposed exclusions
+
+These items are excluded unless the relevant owners provide separate written
+authorization and the Rules of Engagement are updated:
+
+- MedixCloud EMR and patient portal: These are hosted by a third party. CareNet's
+  request alone does not establish permission to test MedixCloud's systems.
+  CareNet should obtain written approval from MedixCloud and clarify which
+  tenant, accounts, and test methods are permitted. Until then, testing will not
+  target the platform or patient data.
+- Cardiac monitoring devices: Excluded because they are safety-critical medical
+  devices managed by the manufacturer. Testing could affect patient care. Any
+  future assessment requires written approval from the device owner and
+  manufacturer, a documented safety plan, and a suitable test environment.
+- NetBridge-managed firewall and VPN infrastructure: Excluded until NetBridge
+  provides written authorization defining the permitted systems and methods.
+  Being "fine with it" as relayed verbally is not sufficient.
+- Denial-of-service testing, destructive actions, persistence, malware
+  deployment, and changes to production data: Not included in this engagement.
+- Physical intrusion and pretexting calls: Excluded from the initial scope. Any
+  social engineering must be separately approved, tightly bounded, and designed
+  to avoid distress or interference with clinical work.
+- Active incident response: This engagement is not an incident-response
+  service. If active compromise is discovered or suspected, testing will pause
+  and the agreed escalation contact will be notified.
+
+4. Red flags and open questions
+
+The following items need resolution before a proposal becomes a final scope:
+
+1. Authority to authorize: David Chen is the CTO, but his authority to approve
+   testing of all CareNet systems, sites, staff, and third-party services has not
+   been verified. The authorized corporate signatory and relevant asset owners
+   must be identified.
+2. Third-party permissions: Written approvals are needed from MedixCloud and
+   NetBridge for any testing involving their systems. No third-party access
+   should be assumed from verbal assurances.
+3. Missing network diagram: David's email refers to an attachment that was not
+   received. CareNet must provide a current diagram and asset inventory.
+4. Unclear meaning of "full network": The request does not define IP ranges,
+   domains, cloud environments, WiFi networks, or exclusions. "Feel free to test
+   everything" is not a usable boundary.
+5. Medical-device safety: Cardiac monitors may be affected by network testing.
+   They remain excluded unless the manufacturer and owner approve a safe,
+   specific plan.
+6. Patient information: The EMR and patient portal may contain sensitive health
+   data. We need to confirm applicable jurisdictions and privacy requirements,
+   and agree how to avoid collecting or exposing patient information.
+7. Social engineering risks: Phishing and pretexting may affect staff wellbeing
+   and clinic operations. The client must define approved targets, messages,
+   timing, safeguards, and stop conditions before this work is considered.
+8. Ransomware history: We need to know whether there is any ongoing compromise,
+   whether systems have been restored, and whether testing could interfere with
+   a current investigation. Evidence from the prior incident should be shared
+   only through an agreed secure process.
+9. Schedule and reporting: Marcus's notes say three weeks, while the insurance
+   deadline is five weeks away. CareNet must confirm the required report date,
+   review time, and whether remediation retesting is expected.
+10. Jurisdiction and hosting: CareNet's operating locations, hosting locations,
+    and applicable legal and contractual requirements need to be confirmed
+    before finalizing the engagement.
+
+5. Initial Rules of Engagement
+
+Testing window: Agree dates and times with CareNet before work begins. Avoid
+clinic peak hours and any period when testing could affect patient care. More
+intrusive testing, if approved, should occur in a scheduled window with CareNet
+IT available.
+
+Communication: Name one primary contact and one backup contact at CareNet, plus
+a Vanguard engagement lead. Confirm contact details and escalation availability
+before testing. Provide a daily status update during active testing.
+
+Emergency stop: Either CareNet or Vanguard may stop testing immediately. Stop if
+a system becomes unstable, patient care may be affected, sensitive data is
+exposed, an active compromise is suspected, or testing reaches an out-of-scope
+asset. Notify the designated contacts promptly and document the reason and
+actions taken.
+
+Prohibited actions: Do not perform denial-of-service testing, destroy or alter
+production data, install persistence, deploy malware, access patient records, or
+test third-party infrastructure without specific written approval.
+
+Accounts and access: CareNet should provide named, least-privilege test accounts
+and synthetic test data where possible. Credentials must be transferred through
+an approved secure method, not ordinary email or chat.
+
+Data handling: Collect only the evidence needed to demonstrate findings. Do not
+retain patient data or unnecessary personal information. Encrypt working files
+and reports, restrict access to the engagement team, and agree on a secure
+delivery method and retention/deletion schedule before testing.
+
+Findings and escalation: Immediately notify CareNet's designated contact about
+any critical exposure, suspected active compromise, or condition that could
+affect clinical operations. The final report should distinguish validated
+findings from observations and include evidence, impact, and remediation
+guidance.
+
+Social engineering: No phishing, calls, impersonation, or staff targeting is
+authorized by this draft. If later approved, the parties must agree on targets,
+dates, pretexts, safety limits, exclusions, reporting, and a process to stop the
+exercise.
+
+6. Authorization and approval required
+
+David's position as CTO and his statement that the CEO trusts him do not, by
+themselves, establish that he can authorize every activity described. Before
+testing, Vanguard should verify the authority of the person signing for CareNet
+and obtain written authorization from the relevant owners of the systems and
+sites.
+
+The signed authorization should identify the approved scope, testing dates,
+permitted methods, exclusions, emergency contacts, and authority to act on behalf
+of CareNet. Separate written approval is required from third parties whose
+systems may be affected, including MedixCloud and NetBridge. Any social
+engineering or medical-device testing requires its own explicit approval and
+safeguards.
+
+7. Items needed before the proposal is finalized
+
+CareNet should provide:
+
+- A current network diagram and inventory of proposed in-scope assets.
+- Confirmed domains, IP ranges, clinic addresses, hosting providers, and system
+  owners.
+- Written confirmation of the authorized CareNet signatory.
+- Written third-party approvals if MedixCloud or NetBridge testing is requested.
+- Testing windows, clinic blackout periods, emergency contacts, and stop
+  conditions.
+- Relevant privacy, data-handling, and insurance reporting requirements.
+- Confirmation of the target report date and whether retesting is included.
+
+Decision: This draft can support a scoping discussion and proposal. It is not
+approval to begin testing. Start only after the final scope and Rules of
+Engagement are agreed in writing and the required authorizations are verified.
